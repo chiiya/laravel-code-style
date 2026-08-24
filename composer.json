@@ -17,16 +17,17 @@
     ],
     "require": {
         "php": "^8.2",
-        "chiiya/code-style-php": "^3.1",
-        "illuminate/contracts": "^11.0|^12.0|^13.0",
+        "chiiya/code-style-php": "^4.0",
+        "driftingly/rector-laravel": "^2.5",
+        "illuminate/contracts": "^12.0|^13.0",
         "larastan/larastan": "^3.0",
         "phpro/grumphp": "^2.10",
         "spatie/laravel-package-tools": "^1.18",
-        "tightenco/tlint": "^9.4"
+        "tightenco/tlint": "^9.6"
     },
     "require-dev": {
         "nunomaduro/collision": "^8.0",
-        "orchestra/testbench": "^9.0|^10.0|^11.0"
+        "orchestra/testbench": "^10.0|^11.0"
     },
     "autoload": {
         "psr-4": {
