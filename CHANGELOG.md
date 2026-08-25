@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-code-style` will be documented in this file.
 
+## 4.1.0 - 2026-08-25
+
+- **TLint preset slimmed** to the rules no other tool in the stack covers (Blade linting, route and request semantics). Removed four linters now redundant with 4.0.0: `NoDatesPropertyOnModels` and `UseAnonymousMigrations` (auto-fixed by the Rector rules `UnifyModelDatesWithCastsRector`/`AnonymousMigrationsRector`), `QualifiedNamesOnlyForClassName` and `RemoveLeadingSlashNamespaces` (covered by php-cs-fixer's `fully_qualified_strict_types` import handling and leading-slash fixers). Also removed `NoLeadingSlashesOnRoutePaths` — leading slashes on route paths are fine. Formatters were removed accordingly.
+
 ## 4.0.0 - 2026-08-24
 
 Companion release to `chiiya/code-style-php` 4.0.0.
