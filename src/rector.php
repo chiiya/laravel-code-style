@@ -66,7 +66,6 @@ use RectorLaravel\Rector\StaticCall\CarbonSetTestNowToTravelToRector;
 use RectorLaravel\Rector\StaticCall\EloquentMagicMethodToQueryBuilderRector;
 use RectorLaravel\Rector\StaticCall\Redirect301ToPermanentRedirectRector;
 use RectorLaravel\Rector\StaticCall\ReplaceAssertTimesSendWithAssertSentTimesRector;
-use RectorLaravel\Rector\StaticCall\RequestStaticValidateToInjectRector;
 use RectorLaravel\Rector\StaticCall\RouteActionCallableRector;
 
 return static function (RectorConfig $config): void {
@@ -133,7 +132,6 @@ return static function (RectorConfig $config): void {
         EloquentMagicMethodToQueryBuilderRector::class,
         Redirect301ToPermanentRedirectRector::class,
         ReplaceAssertTimesSendWithAssertSentTimesRector::class,
-        RequestStaticValidateToInjectRector::class,
         RouteActionCallableRector::class,
         ScopeNamedClassMethodToScopeAttributedClassMethodRector::class,
         ContainerBindConcreteWithClosureOnlyRector::class,

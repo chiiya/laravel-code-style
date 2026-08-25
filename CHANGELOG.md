@@ -2,6 +2,10 @@
 
 All notable changes to `laravel-code-style` will be documented in this file.
 
+## 4.1.1 - 2026-08-25
+
+- **Removed `RequestStaticValidateToInjectRector`** — despite its name it converts *any* `request()` helper call in *any* class method into an injected `Request $request` parameter. Laravel only method-injects controller actions, so in event listeners, jobs, and other container-invoked classes this produced fatal `ArgumentCountError`s at dispatch time. It also contradicted the tlint preset's `RequestHelperFunctionWherePossible`, which pushes toward the `request()` helper.
+
 ## 4.1.0 - 2026-08-25
 
 - **TLint preset slimmed** to the rules no other tool in the stack covers (Blade linting, route and request semantics). Removed four linters now redundant with 4.0.0: `NoDatesPropertyOnModels` and `UseAnonymousMigrations` (auto-fixed by the Rector rules `UnifyModelDatesWithCastsRector`/`AnonymousMigrationsRector`), `QualifiedNamesOnlyForClassName` and `RemoveLeadingSlashNamespaces` (covered by php-cs-fixer's `fully_qualified_strict_types` import handling and leading-slash fixers). Also removed `NoLeadingSlashesOnRoutePaths` — leading slashes on route paths are fine. Formatters were removed accordingly.
